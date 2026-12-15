@@ -50,7 +50,7 @@ Explore all official Alera submodules on our [**Gmodstore Team Page**](https://w
 
 ### Prerequisites
 * A **Garry's Mod** dedicated or listen server.
-* **AleraUI** installed alongside `AleraLib` whenever you use visual Alera submodules (`AleraHUD`, `AleraChat`, `AleraScoreboard`).
+* **AleraUI** installed alongside `AleraLib` whenever you use visual Alera submodules.
 
 ### Step-by-Step Installation
 
