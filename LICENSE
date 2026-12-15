@@ -1,0 +1,35 @@
+Copyright (c) 2026 Tyrex / Alera Framework. All Rights Reserved.
+
+PROPRIETARY SOURCE-AVAILABLE LICENSE (ALERALIB)
+
+1. Grant of License
+You are granted a free, non-exclusive, non-transferable license to:
+a) Download, install, and run this software on personal or commercial Garry's
+   Mod servers (including servers offering donations or VIP ranks).
+b) Modify and customize the source code solely for internal use on your own
+   Garry's Mod server(s).
+c) Develop third-party Garry's Mod addons or scripts that interface with its
+   public API.
+
+2. Strict Restrictions
+You may NOT:
+a) Upload, re-upload, publish, mirror, share, or redistribute this software—in
+   whole or in part, whether in its original or modified form—on GitHub,
+   Steam Workshop, Gmodstore, Discord, forums, file hosts, or any other
+   platform. (Automatic client-side file transfers performed by Garry's Mod
+   when players connect to your server are permitted.)
+b) Sell, rent, lease, sublicense, or bundle this software (original or
+   modified) as part of any paid product, pre-made server pack, or paid
+   commission.
+c) Remove or alter the copyright and license notices contained in the files.
+
+3. Ownership
+All rights, title, and intellectual property in and to the original software
+remain exclusively with the copyright holder.
+
+4. Disclaimer of Warranty
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE USE OF THIS SOFTWARE.
