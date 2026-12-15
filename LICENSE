@@ -7,7 +7,8 @@ You are granted a free, non-exclusive, non-transferable license to:
 a) Download, install, and run this software on personal or commercial Garry's
    Mod servers (including servers offering donations or VIP ranks).
 b) Modify and customize the source code solely for internal use on your own
-   Garry's Mod server(s).
+   Garry's Mod server(s) (including private access for staff or developers
+   working exclusively on your server(s) under these same terms).
 c) Develop third-party Garry's Mod addons or scripts that interface with its
    public API.
 
@@ -16,7 +17,7 @@ You may NOT:
 a) Upload, re-upload, publish, mirror, share, or redistribute this software—in
    whole or in part, whether in its original or modified form—on GitHub,
    Steam Workshop, Gmodstore, Discord, forums, file hosts, or any other
-   platform. (Automatic client-side file transfers performed by Garry's Mod
+   platform. (Automatic client-side file transfers via Garry's Mod or FastDL
    when players connect to your server are permitted.)
 b) Sell, rent, lease, sublicense, or bundle this software (original or
    modified) as part of any paid product, pre-made server pack, or paid
