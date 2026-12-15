@@ -65,8 +65,6 @@ Explore all official Alera submodules on our [**Gmodstore Team Page**](https://w
            ├── addon.json
            ├── LICENSE
            ├── README.md
-           ├── API_DOCS.md
-           ├── FUNCTION_PHILOSOPHY.md
            └── lua/
                ├── autorun/
                └── aleralib/
